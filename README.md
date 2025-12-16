@@ -218,9 +218,8 @@ java Client.java       # Start TicTacToe Client
 ---
 
 ## 👨‍💻 Authors
-
+* **Md. Abdullah Al Moin** — Developer
 * **Md. Zehadul Islam** — Developer
-* **Md. Abdullah Al Moin** — Contributor
 
 ---
 
